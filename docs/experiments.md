@@ -18,6 +18,8 @@ Saved outputs from an earlier Beethoven session show 213 restored frames at 30 f
 
 KEEP was tested separately on the LivePortrait output. The notebook recorded approximately 210 seconds for that restoration run. MuseTalk consumed the CodeFormer result. No matched speed or quality benchmark established a winner.
 
-## Why there is no Nefertiti video here
+## What the Nefertiti preview demonstrates
+
+The [captioned preview](../videos/Nefertiti.mp4) tests Wav2Lip on the reconstructed still with a synthetic voice. It does not validate the full notebook.
 
 During review I found that the animation cell still used the Beethoven sample, even when the reconstruction preview showed Nefertiti. The current notebook uses the generated PNG as the animation source. Its handoff was checked with simulated inputs. A fresh end-to-end run is the first item on the roadmap.
