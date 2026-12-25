@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use TimeCapsule AI in your research, please cite this software and the upstream models you use."
+type: software
+title: "TimeCapsule AI: Reviving Historical Figures Through AI"
+authors:
+  - given-names: Muhammad
+    family-names: Adnan
+repository-code: "https://github.com/Adnan4637/TimeCapsule-AI"
+license: MIT
