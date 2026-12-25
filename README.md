@@ -9,6 +9,14 @@ I built TimeCapsule AI to explore how a painting or sculpture could become a tal
 
 The model kept the tall headdress and broad collar while changing the angle. It also added a pendant and changed the clothing. The portrait is an artistic interpretation. It cannot establish what Nefertiti looked like in life.
 
+## Video demo
+
+[Watch Nefertiti speak · MP4, 10 seconds](videos/Nefertiti.mp4) · [Download the MP4](https://raw.githubusercontent.com/Adnan4637/TimeCapsule-AI/main/videos/Nefertiti.mp4)
+
+This captioned preview animates the portrait above with [Wav2Lip](https://github.com/Rudrabha/Wav2Lip) using an [ONNX export](https://huggingface.co/bluefoxcreation/Wav2lip-Onnx), synthetic narration and two animated blinks. It was rendered separately from the LivePortrait and MuseTalk notebook. The words are fictional and the voice is synthetic. The demo is for noncommercial research, academic or personal use.
+
+> You may know my face from the bust of Nefertiti. My voice and movement are imagined by TimeCapsule AI.
+
 **Project status** · The still above comes from a completed reconstruction run. A separate Beethoven run produced a six-second talking video. The revised notebook now passes the reconstructed portrait into animation. That full sequence still needs a fresh GPU test.
 
 ## Try it in Google Colab
